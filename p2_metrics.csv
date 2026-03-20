@@ -1,0 +1,11 @@
+Metric,Value
+Dataset_Restaurants,8785.0
+SVD_RMSE,0.7058
+SVD_MAE,0.5607
+CV_RMSE_Mean,1.1681
+CV_RMSE_Std,0.0074
+Explained_Variance,0.1857
+Precision@5,0.848
+Recall@5,0.0897
+Precision@10,0.842
+Recall@10,0.1783
